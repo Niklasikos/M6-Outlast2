@@ -26,7 +26,11 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+
   m_SkyboxMaterial: {fileID: 0}
+
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -119,6 +123,9 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+
+--- !u!1 &483159801
+
 --- !u!1 &46982495
 GameObject:
   m_ObjectHideFlags: 0
@@ -507,6 +514,7 @@ PrefabInstance:
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0c6d5a09eda0545851fa9ef9d8e8af, type: 3}
 --- !u!1 &1073980013
+
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -514,12 +522,19 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+
+  - component: {fileID: 483159803}
+  - component: {fileID: 483159802}
+  m_Layer: 0
+  m_Name: Directional Light
+
   - component: {fileID: 1073980014}
   - component: {fileID: 1073980017}
   - component: {fileID: 1073980016}
   - component: {fileID: 1073980015}
   m_Layer: 5
   m_Name: Canvas
+
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -531,16 +546,93 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+
+  m_GameObject: {fileID: 483159801}
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 1
+  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &483159803
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483159801}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+
   m_GameObject: {fileID: 1073980013}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0, y: 0, z: 0}
+
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 46982496}
   - {fileID: 658357828}
   - {fileID: 1926160782}
   m_Father: {fileID: 0}
+
+  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!1 &1384872583
+
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -611,6 +703,7 @@ Canvas:
   m_SortingOrder: 0
   m_TargetDisplay: 0
 --- !u!1 &1275363264
+
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -618,16 +711,28 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
+
+  - component: {fileID: 1384872586}
+  - component: {fileID: 1384872585}
+  - component: {fileID: 1384872584}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+
   - component: {fileID: 1275363267}
   - component: {fileID: 1275363266}
   - component: {fileID: 1275363265}
   m_Layer: 0
   m_Name: EventSystem
   m_TagString: Untagged
+
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+
+--- !u!81 &1384872584
+
 --- !u!114 &1275363265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -902,20 +1007,31 @@ MonoBehaviour:
       data2: 0
   defaultFrameSettings: 0
 --- !u!81 &1657701317
+
 AudioListener:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+
+  m_GameObject: {fileID: 1384872583}
+  m_Enabled: 1
+--- !u!20 &1384872585
+
   m_GameObject: {fileID: 1657701315}
   m_Enabled: 1
 --- !u!20 &1657701318
+
 Camera:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+
+  m_GameObject: {fileID: 1384872583}
+
   m_GameObject: {fileID: 1657701315}
+
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
@@ -945,21 +1061,36 @@ Camera:
   field of view: 60
   orthographic: 0
   orthographic size: 5
+
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
     m_Bits: 55
+
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
   m_TargetEye: 3
+
+  m_HDR: 1
+  m_AllowMSAA: 1
+
   m_HDR: 0
   m_AllowMSAA: 0
+
   m_AllowDynamicResolution: 0
   m_ForceIntoRT: 0
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
+
+--- !u!4 &1384872586
+
 --- !u!4 &1657701319
 Transform:
   m_ObjectHideFlags: 0
@@ -1342,6 +1473,7 @@ Light:
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
 --- !u!4 &2029752892
+
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1349,6 +1481,15 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2029752889}
   serializedVersion: 2
+
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+
   m_LocalRotation: {x: -0.00000028312203, y: -0.0000004768371, z: -1, w: 1.3500309e-13}
   m_LocalPosition: {x: 0.05, y: 0.01, z: -0.56}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -1356,12 +1497,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1657701319}
   m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
+
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+
+  - {fileID: 1384872586}
+  - {fileID: 483159803}
+
   - {fileID: 793135198}
   - {fileID: 95893690}
   - {fileID: 1073980014}
   - {fileID: 1275363267}
   - {fileID: 1281383628}
+
