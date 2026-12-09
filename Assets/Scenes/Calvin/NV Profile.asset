@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b24b200358312b4fa1004e2431c2f1f, type: 3}
   m_Name: ShadowsMidtonesHighlights
   m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime::UnityEngine.Rendering.HighDefinition.ShadowsMidtonesHighlights
-  active: 1
+  active: 0
   shadows:
     m_OverrideState: 1
     m_Value: {x: 0.41435492, y: 1, z: 0.2892664, w: -0.85591984}
@@ -142,7 +142,7 @@ MonoBehaviour:
     m_Value: -7
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 0.509434, g: 0.509434, b: 0.509434, a: 1}
+    m_Value: {r: 0.010304321, g: 0.3207547, b: 0, a: 1}
   hueShift:
     m_OverrideState: 1
     m_Value: 0
