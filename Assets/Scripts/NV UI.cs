@@ -52,7 +52,7 @@ public class NVUI : MonoBehaviour
 			{
 				nvpaneltriggered = true;
 			}
-			panel.gameObject.SetActive(icontriggered);
+			// panel.gameObject.SetActive(icontriggered);
 
 		}
 
