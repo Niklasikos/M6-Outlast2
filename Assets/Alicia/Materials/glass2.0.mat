@@ -158,8 +158,8 @@ Material:
     - _AlphaCutoffPrepass: 0.5
     - _AlphaCutoffShadow: 0.5
     - _AlphaDstBlend: 10
-    - _AlphaRemapMax: 0.93692034
-    - _AlphaRemapMin: 0
+    - _AlphaRemapMax: 0.9703156
+    - _AlphaRemapMin: 0.03339523
     - _AlphaSrcBlend: 1
     - _Anisotropy: 0
     - _BlendMode: 0
