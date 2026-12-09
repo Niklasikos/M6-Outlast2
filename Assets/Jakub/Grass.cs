@@ -1,4 +1,4 @@
-using UnityEngine;
+    using UnityEngine;
 
 public class Grass : MonoBehaviour
 {
@@ -28,7 +28,7 @@ public class Grass : MonoBehaviour
                 float dichtbijheid = (jugador.transform.position - obj.transform.position).magnitude * 2;
                 Debug.Log(dichtbijheid);
                 obj.transform.rotation = Quaternion.Euler(Mathf.Sin((Time.time+obj.transform.position.x*50)*cesped_velocidad)*cesped_fuerza, (transform.position.x+transform.position.z*0.3f)*999, Mathf.Sin((Time.time+obj.transform.position.z*50)*cesped_velocidad*0.75f)*cesped_fuerza); 
-            }  
+            }
         }
     }
     //probeer deze functie af te maken door grass te instantieren on start
@@ -44,5 +44,9 @@ public class Grass : MonoBehaviour
                 
             }
         }
+    }
+    public void wiggle()
+    {
+        
     }
 }
