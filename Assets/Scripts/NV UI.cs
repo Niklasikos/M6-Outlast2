@@ -5,16 +5,17 @@ using UnityEngine.UI;
 
 public class NVUI : MonoBehaviour
 {
-    public Image battery;
-    public Image icon1, icon2, icon3;
-    public Light flashlight;
+    [SerializeField] private Image battery;
+    [SerializeField] private Image icon1, icon2, icon3;
+    [SerializeField] private Light flashlight;
 
-    public Image panel;
-    bool icontriggered=false;
-    bool flashlighttriggered=false;
-	bool nvpaneltriggered = false;
+    [SerializeField] private Image panel;
+    private bool icontriggered=false;
+    private bool flashlighttriggered=false;
+	private bool nvpaneltriggered = false;
     void Awake()
     {
+		icon1.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
 		icon2.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
 		icon3.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
     }
@@ -55,9 +56,6 @@ public class NVUI : MonoBehaviour
 
 		}
 
-        if (Keyboard.current.eKey.isPressed)
-        {
-        battery.gameObject.SetActive(false);
-        }
+
     }
 }
