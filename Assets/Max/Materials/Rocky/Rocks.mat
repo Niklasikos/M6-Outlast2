@@ -62,7 +62,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Color:
-        m_Texture: {fileID: 2800000, guid: d2384b2dd88bdfa469dd5bb72d6960f5, type: 3}
+        m_Texture: {fileID: 2800000, guid: e33e7d45ad4520a46b609161f9922825, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DefaultWhiteTex:
@@ -260,7 +260,7 @@ Material:
     - _ExcludeFromTUAndAA: 0
     - _Glossiness: 0.5
     - _GlossyReflections: 1
-    - _HeightAmp: 5
+    - _HeightAmp: 2.63
     - _HeightAmplitude: 0.02
     - _HeightCenter: 0.5
     - _HeightMapParametrization: 0
@@ -300,6 +300,7 @@ Material:
     - _RefractionModel: 0
     - _RenderQueueType: 1
     - _RequireSplitLighting: 0
+    - _Roughness_1: 0
     - _Smoothness: 0.5
     - _SmoothnessRemapMax: 1
     - _SmoothnessRemapMin: 0
@@ -318,7 +319,7 @@ Material:
     - _StencilWriteMaskDistortionVec: 4
     - _StencilWriteMaskGBuffer: 15
     - _StencilWriteMaskMV: 41
-    - _Steps: 13
+    - _Steps: 200
     - _SubsurfaceMask: 1
     - _SupportDecals: 1
     - _SurfaceType: 0
