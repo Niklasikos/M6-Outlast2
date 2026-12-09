@@ -15,7 +15,7 @@ public class GpuInstancing : MonoBehaviour
         argsBuffer = new ComputeBuffer(1, 5 * sizeof(uint), ComputeBufferType.IndirectArguments);
         uint[] args = new uint[5] { 0,0,0,0,0};
         args[0] = mesh.GetIndexCount(0);
-        args[1] = 100;
+        args[1] = 10000;
         args[2] = mesh.GetIndexStart(0);
         args[3] = mesh.GetBaseVertex(0);
         args[4] = 0;
