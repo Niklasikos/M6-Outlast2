@@ -1,5 +1,61 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7623585166322979877
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b24b200358312b4fa1004e2431c2f1f, type: 3}
+  m_Name: ShadowsMidtonesHighlights
+  m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime::UnityEngine.Rendering.HighDefinition.ShadowsMidtonesHighlights
+  active: 1
+  shadows:
+    m_OverrideState: 1
+    m_Value: {x: 0.41435492, y: 1, z: 0.2892664, w: -0.85591984}
+  midtones:
+    m_OverrideState: 1
+    m_Value: {x: 0.33423498, y: 1, z: 0.21509731, w: -0.019020589}
+  highlights:
+    m_OverrideState: 1
+    m_Value: {x: 0.47019967, y: 1, z: 0.38796836, w: -0.8749413}
+  shadowsStart:
+    m_OverrideState: 0
+    m_Value: 0
+  shadowsEnd:
+    m_OverrideState: 0
+    m_Value: 0.3
+  highlightsStart:
+    m_OverrideState: 0
+    m_Value: 0.55
+  highlightsEnd:
+    m_OverrideState: 0
+    m_Value: 1
+--- !u!114 &-7169346916378330801
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0775cbb206825d541bf6c0297ee524ca, type: 3}
+  m_Name: SplitToning
+  m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime::UnityEngine.Rendering.HighDefinition.SplitToning
+  active: 0
+  shadows:
+    m_OverrideState: 0
+    m_Value: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  highlights:
+    m_OverrideState: 1
+    m_Value: {r: 0.67205566, g: 0.70440245, b: 0.6224437, a: 1}
+  balance:
+    m_OverrideState: 0
+    m_Value: 19
 --- !u!114 &-1109826235336858079
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -18,10 +74,10 @@ MonoBehaviour:
     m_Value: 3
   intensity:
     m_OverrideState: 1
-    m_Value: 0.613
+    m_Value: 0.61
   response:
     m_OverrideState: 1
-    m_Value: 0.8
+    m_Value: 0.89
   texture:
     m_OverrideState: 1
     m_Value: {fileID: 0}
@@ -38,9 +94,11 @@ MonoBehaviour:
   m_Name: NV Profile
   m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.VolumeProfile
   components:
-  - {fileID: -1109826235336858079}
-  - {fileID: 8852053318237005463}
   - {fileID: 6359366958325914682}
+  - {fileID: -1109826235336858079}
+  - {fileID: -7623585166322979877}
+  - {fileID: 8852053318237005463}
+  - {fileID: -7169346916378330801}
 --- !u!114 &6359366958325914682
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -59,10 +117,10 @@ MonoBehaviour:
     m_Value: {x: 1, y: 1, z: 1, w: 0}
   gamma:
     m_OverrideState: 1
-    m_Value: {x: 0.91010755, y: 1, z: 0.9188542, w: 0.5741626}
+    m_Value: {x: 0.94143504, y: 1, z: 0.9769223, w: 0.003549667}
   gain:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 1, z: 1, w: 0}
+    m_Value: {x: 1, y: 1, z: 1, w: 0.2853072}
 --- !u!114 &8852053318237005463
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -78,16 +136,16 @@ MonoBehaviour:
   active: 1
   postExposure:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: -1.77
   contrast:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: -7
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    m_Value: {r: 0.509434, g: 0.509434, b: 0.509434, a: 1}
   hueShift:
     m_OverrideState: 1
     m_Value: 0
   saturation:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: -93
