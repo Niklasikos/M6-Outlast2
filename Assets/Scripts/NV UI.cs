@@ -5,11 +5,20 @@ using UnityEngine.UI;
 
 public class NVUI : MonoBehaviour
 {
-    public Image battery;
-    public Image icons;
-    public Light flashlight;
-    bool icontriggered=false;
-    bool flashlighttriggered=false;
+    [SerializeField] private Image battery;
+    [SerializeField] private Image icon1, icon2, icon3;
+    [SerializeField] private Light flashlight;
+
+    [SerializeField] private Image panel;
+    private bool icontriggered=false;
+    private bool flashlighttriggered=false;
+	private bool nvpaneltriggered = false;
+    void Awake()
+    {
+		icon1.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
+		icon2.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
+		icon3.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
+    }
     void Update()
     {
         if(Keyboard.current.fKey.wasPressedThisFrame)
@@ -20,9 +29,10 @@ public class NVUI : MonoBehaviour
 			}
             else if(!icontriggered)
             {
-            icontriggered = true;
+            	icontriggered = true;
             }
-			icons.gameObject.SetActive(icontriggered);
+			icon2.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
+			icon3.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
 
 			if (flashlighttriggered)
 			{
@@ -34,11 +44,18 @@ public class NVUI : MonoBehaviour
 			}
 			flashlight.gameObject.SetActive(flashlighttriggered);
 
+			if (nvpaneltriggered)
+			{
+				nvpaneltriggered = false;
+			}
+			else if (!nvpaneltriggered)
+			{
+				nvpaneltriggered = true;
+			}
+			// panel.gameObject.SetActive(icontriggered);
+
 		}
 
-        if (Keyboard.current.eKey.isPressed)
-        {
-        battery.gameObject.SetActive(false);
-        }
+
     }
 }
