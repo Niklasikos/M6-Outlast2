@@ -59,7 +59,7 @@ MonoBehaviour:
     m_Value: {x: 1, y: 1, z: 1, w: 0}
   gamma:
     m_OverrideState: 1
-    m_Value: {x: 0.9367595, y: 1, z: 0.94709545, w: 0.5741626}
+    m_Value: {x: 0.93966246, y: 1, z: 0.96332234, w: 0.5741626}
   gain:
     m_OverrideState: 1
     m_Value: {x: 1, y: 1, z: 1, w: 0}
