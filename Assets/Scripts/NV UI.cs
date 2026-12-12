@@ -15,9 +15,9 @@ public class NVUI : MonoBehaviour
 	private bool nvpaneltriggered = false;
     void Awake()
     {
-		icon1.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
-		icon2.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
-		icon3.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
+		icon1.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
+		icon2.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
+		icon3.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
     }
     void Update()
     {
@@ -31,8 +31,8 @@ public class NVUI : MonoBehaviour
             {
             	icontriggered = true;
             }
-			icon2.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
-			icon3.CrossFadeAlpha(icontriggered ? 1f : 0.10f, 0, false);
+			icon2.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
+			icon3.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
 
 			if (flashlighttriggered)
 			{
