@@ -1,61 +1,55 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.HighDefinition;
 using UnityEngine.UI;
-
 
 public class NVUI : MonoBehaviour
 {
-    [SerializeField] private Image battery;
     [SerializeField] private Image icon1, icon2, icon3;
     [SerializeField] private Light flashlight;
+    [SerializeField] private Volume volume;
+    [SerializeField] private Camera playerCamera;
 
-    [SerializeField] private Image panel;
-    private bool icontriggered=false;
-    private bool flashlighttriggered=false;
-	private bool nvpaneltriggered = false;
+    private bool icontriggered = false;
+    private bool flashlighttriggered = false;
+    private NightVisionPostProcess nvp;
+
     void Awake()
     {
-		icon1.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
-		icon2.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
-		icon3.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
+        if (volume == null || !volume.profile.TryGet(out nvp))
+        {
+            Debug.LogError("Night Vision Volume or Post Process missing!");
+            enabled = false;
+            return;
+        }
+
+        icontriggered = false;
+        flashlighttriggered = false;
+
+        nvp.intensity.value = 0f;
+        volume.enabled = true;
+
+        flashlight.gameObject.SetActive(false);
+
+        icon1.CrossFadeAlpha(0.10f, 0, false);
+        icon2.CrossFadeAlpha(0.10f, 0, false);
+        icon3.CrossFadeAlpha(0.10f, 0, false);
     }
+
     void Update()
     {
-        if(Keyboard.current.fKey.wasPressedThisFrame)
+        if (Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame)
         {
-			if (icontriggered)
-			{
-                icontriggered = false;
-			}
-            else if(!icontriggered)
-            {
-            	icontriggered = true;
-            }
-			icon2.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
-			icon3.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
+            icontriggered = !icontriggered;
 
-			if (flashlighttriggered)
-			{
-				flashlighttriggered = false;
-			}
-			else if (!flashlighttriggered)
-			{
-				flashlighttriggered = true;
-			}
-			flashlight.gameObject.SetActive(flashlighttriggered);
+            nvp.intensity.value = icontriggered ? 1f : 0f;
 
-			if (nvpaneltriggered)
-			{
-				nvpaneltriggered = false;
-			}
-			else if (!nvpaneltriggered)
-			{
-				nvpaneltriggered = true;
-			}
-			// panel.gameObject.SetActive(icontriggered);
+            icon2.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
+            icon3.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
 
-		}
-
-
+            flashlighttriggered = !flashlighttriggered;
+            flashlight.gameObject.SetActive(flashlighttriggered);
+        }
     }
 }
