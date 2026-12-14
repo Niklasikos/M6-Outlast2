@@ -55,28 +55,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3f5b708ac1e35e4a8961b18ca47127d, type: 3}
   m_Name: NightVisionPostProcess
   m_EditorClassIdentifier: Assembly-CSharp::NightVisionPostProcess
-  active: 1
+  active: 0
   intensity:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 0
   tint:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: {r: 0.68235296, g: 0.73333335, b: 0.627451, a: 1}
   brightness:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 1.3
   vignette:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 1
   vignetteSize:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 0.417
   lightLift:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 0.8
   lightThreshold:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 0.35
   lightSoftness:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 0.4

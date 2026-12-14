@@ -13,22 +13,12 @@ public class NVUI : MonoBehaviour
 
     private bool icontriggered = false;
     private bool flashlighttriggered = false;
-    private NightVisionPostProcess nvp;
+
 
     void Awake()
-    {
-        if (volume == null || !volume.profile.TryGet(out nvp))
-        {
-            Debug.LogError("Night Vision Volume or Post Process missing!");
-            enabled = false;
-            return;
-        }
-
+    { 
         icontriggered = false;
         flashlighttriggered = false;
-
-        nvp.intensity.value = 0f;
-        volume.enabled = true;
 
         flashlight.gameObject.SetActive(false);
 
@@ -42,8 +32,6 @@ public class NVUI : MonoBehaviour
         if (Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame)
         {
             icontriggered = !icontriggered;
-
-            nvp.intensity.value = icontriggered ? 1f : 0f;
 
             icon2.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);
             icon3.CrossFadeAlpha(icontriggered ? 0.9f : 0.10f, 0, false);

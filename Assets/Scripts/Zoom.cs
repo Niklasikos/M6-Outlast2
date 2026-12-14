@@ -10,7 +10,7 @@ public class Zoom : MonoBehaviour
     [SerializeField] private TextMeshProUGUI fCount;
     [SerializeField] private float[] fValues;
     [SerializeField] private float[] zoomLevels = new float[] { 70f, 60f, 50f, 40f, 30f };
-    private int arrayindex = 2;
+    private int arrayindex = 0;
     void Start()
     {
         fCount.text = $"F{fValues[arrayindex].ToString("F1")}";
