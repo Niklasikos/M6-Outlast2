@@ -8,7 +8,9 @@ public class Movement : MonoBehaviour
     [SerializeField] private float bobHorizontalAmount = 0.04f;
     [SerializeField] private float bobTiltAmount = 2f;
     [SerializeField] private float bobSmoothness = 8f;
-
+    [SerializeField] private float idleLookFrequency = 1.5f;
+    [SerializeField] private float idleLookAmount = 1.5f;
+    private float idleLookTimer;
     private Vector3 cameraStartPosition;
     private float bobTimer;
 
@@ -119,15 +121,25 @@ public class Movement : MonoBehaviour
         {
             bobTimer = 0f;
 
+            idleLookTimer += Time.deltaTime * idleLookFrequency;
+
+            float idleLook = Mathf.Sin(idleLookTimer) * idleLookAmount;
+
             pCamera.localPosition = Vector3.Lerp(
                 pCamera.localPosition,
                 cameraStartPosition,
                 bobSmoothness * Time.deltaTime
             );
 
+            Quaternion targetRotation = Quaternion.Euler(
+                xRotation + idleLook,
+                0f,
+                0f
+            );
+
             pCamera.localRotation = Quaternion.Slerp(
                 pCamera.localRotation,
-                Quaternion.Euler(xRotation, 0f, 0f),
+                targetRotation,
                 bobSmoothness * Time.deltaTime
             );
         }
