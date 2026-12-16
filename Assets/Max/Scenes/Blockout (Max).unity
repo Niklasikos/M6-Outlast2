@@ -2161,7 +2161,7 @@ Light:
   serializedVersion: 12
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 780337
+  m_Intensity: 3121348
   m_Range: 6.94
   m_SpotAngle: 81.90521
   m_InnerSpotAngle: 45.25592
@@ -12379,6 +12379,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: WildGrass_2 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 788a3cbc93133024c905bf0a683fc3a9, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2307605958835220055, guid: 788a3cbc93133024c905bf0a683fc3a9, type: 3}
       propertyPath: m_LocalScale.x
       value: 305.9408
@@ -14170,7 +14174,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1648968548
 Transform:
   m_ObjectHideFlags: 0
