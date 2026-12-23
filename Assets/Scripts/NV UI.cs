@@ -1,14 +1,11 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Rendering;
 using UnityEngine.UI;
 
 public class NVUI : MonoBehaviour
 {
     [SerializeField] private Image icon1, icon2, icon3;
     [SerializeField] private Light flashlight;
-    [SerializeField] private Volume volume;
-    [SerializeField] private Camera playerCamera;
 
     private bool icontriggered = false;
     private bool flashlighttriggered = false;

@@ -117,7 +117,7 @@ MonoBehaviour:
     m_Value: {x: 1, y: 1, z: 1, w: 0}
   gamma:
     m_OverrideState: 1
-    m_Value: {x: 0.93966246, y: 1, z: 0.96332234, w: 0.5741626}
+    m_Value: {x: 0.94143504, y: 1, z: 0.9769223, w: 0.003549667}
   gain:
     m_OverrideState: 1
     m_Value: {x: 1, y: 1, z: 1, w: 0.2853072}
@@ -142,7 +142,7 @@ MonoBehaviour:
     m_Value: -7
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 0.4490565, g: 0.4465147, b: 0.4465147, a: 1}
+    m_Value: {r: 0.010304321, g: 0.3207547, b: 0, a: 1}
   hueShift:
     m_OverrideState: 1
     m_Value: 0
